@@ -37,6 +37,24 @@ GitHub 잔디가 당신의 커밋을 보여주듯, **TokenPhage**는 Claude Code
       <code>https://api.tokenphage.com/badge/kobenlys?theme=claude&amp;mode=light</code>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2"><strong>grass-claude · light</strong></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=grass-claude" alt="TokenPhage grass-claude light 배지"></a><br/>
+      <code>https://api.tokenphage.com/badge/kobenlys?theme=grass-claude</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><strong>grass-claude · dark</strong></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=grass-claude&amp;mode=dark" alt="TokenPhage grass-claude dark 배지"></a><br/>
+      <code>https://api.tokenphage.com/badge/kobenlys?theme=grass-claude&amp;mode=dark</code>
+    </td>
+  </tr>
 </table>
 
 </div>
