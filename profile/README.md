@@ -59,6 +59,44 @@ GitHub 잔디가 당신의 커밋을 보여주듯, **TokenPhage**는 Claude Code
 
 </div>
 
+### 🏅 베타 테스터 배지
+
+> 클로즈드 베타(2026-07~08) 기여자에게 **운영자가 부여**하는 배지입니다. 자격이 없는 계정은 대신 안내 배지가 표시됩니다.
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><strong>cyan · 기본</strong></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=beta-tester" alt="TokenPhage beta-tester cyan 배지"></a><br/>
+      <code>[![Tokenphage](https://api.tokenphage.com/badge/&lt;your-github-name&gt;?theme=beta-tester)](https://github.com/TOKENPHAGE)</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>green</strong></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=beta-tester&amp;mode=green" alt="TokenPhage beta-tester green 배지"></a><br/>
+      <code>[![Tokenphage](https://api.tokenphage.com/badge/&lt;your-github-name&gt;?theme=beta-tester&amp;mode=green)](https://github.com/TOKENPHAGE)</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>purple</strong></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=beta-tester&amp;mode=purple" alt="TokenPhage beta-tester purple 배지"></a><br/>
+      <code>[![Tokenphage](https://api.tokenphage.com/badge/&lt;your-github-name&gt;?theme=beta-tester&amp;mode=purple)](https://github.com/TOKENPHAGE)</code>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 ### 🎫 배지 한 장에 담기는 정보
 
 - 🔥 **누적 토큰 사용량**
