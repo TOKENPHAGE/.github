@@ -37,11 +37,29 @@ GitHub 잔디가 당신의 커밋을 보여주듯, **TokenPhage**는 Claude Code
       <code>[![Tokenphage](https://api.tokenphage.com/badge/&lt;your-github-name&gt;?theme=claude&amp;mode=light)](https://github.com/TOKENPHAGE)</code>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2"><strong>grass-claude · light</strong></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=grass-claude" alt="TokenPhage grass-claude light 배지"></a><br/>
+      <code>[![Tokenphage](https://api.tokenphage.com/badge/&lt;your-github-name&gt;?theme=grass-claude)](https://github.com/TOKENPHAGE)</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><strong>grass-claude · dark</strong></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/kobenlys?theme=grass-claude&amp;mode=dark" alt="TokenPhage grass-claude dark 배지"></a><br/>
+      <code>[![Tokenphage](https://api.tokenphage.com/badge/&lt;your-github-name&gt;?theme=grass-claude&amp;mode=dark)](https://github.com/TOKENPHAGE)</code>
+    </td>
+  </tr>
 </table>
 
 </div>
 
-> 🎫 위는 대표 2종이에요. **grass 테마 · 베타 테스터 배지 · 마스코트 레벨 · 색상 모드**를 포함한 전체 목록은 👉 **[배지 카탈로그](https://github.com/TOKENPHAGE/tokenphage-api/blob/main/BADGES.md)** 에서 확인하세요.
+> 🎫 **베타 테스터 배지 · 마스코트 레벨 · 색상 모드 등** 전체 목록은 👉 **[배지 카탈로그](https://github.com/TOKENPHAGE/tokenphage-api/blob/main/BADGES.md)** 에서 확인하세요.
 
 ### 🎫 배지 한 장에 담기는 정보
 
